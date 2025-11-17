@@ -1,0 +1,82 @@
+{
+  "@context": {
+    "@language": "en-us",
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "CIP119": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0119/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP119:body",
+      "@context": {
+        "references": {
+          "@id": "CIP119:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Identity": "CIP119:IdentityReference",
+            "Link": "CIP119:LinkReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP119:referenceHash",
+              "@context": {
+                "hashDigest": "CIP119:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "paymentAddress": "CIP119:paymentAddress",
+        "givenName": "CIP119:givenName",
+        "image": {
+          "@id": "CIP119:image",
+          "@context": {
+            "ImageObject": "https://schema.org/ImageObject",
+            "contentUrl": "CIP119:contentUrl",
+            "sha256": "CIP119:sha256"
+          }
+        },
+        "objectives": "CIP119:objectives",
+        "motivations": "CIP119:motivations",
+        "qualifications": "CIP119:qualifications",
+        "doNotList": "CIP119:doNotList"
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "hashAlgorithm": "blake2b-256",
+  "body": {
+    "givenName": "Martin Drep",
+    "image": {
+      "@type": "ImageObject",
+      "contentUrl": "https://x.com/martin_musagara/photo",
+      "sha256": "f9813d40cb3a9afc2f1b61cc90023d78e66e50385ff2ac6dd8b59978484a3839"
+    },
+    "motivations": " My experience at the Constitutional Convention in Nairobi, my work as an SPO, and my involvement in Project Catalyst have given me a solid understanding of governance from both the technical and community sides. I’ve also spent years onboarding and supporting builders in Goma and Nyiragongo, which helps me represent real community needs. I want to use this experience to contribute to a stronger and more engaged governance culture.",
+    "objectives": "\nCardano. ",
+    "paymentAddress": "addr_test1qzxr3eh6uvc5caflfjf2z44xkdn83374nsn5mr342dar29w48ekqcvd9dxks4dxxuqdqnajqg7nmld4sj3e2au8pqhaqkk9v66",
+    "qualifications": "Nice understanding of the cardano governance. ",
+    "references": [
+      {
+        "@type": "Link",
+        "label": "X account",
+        "uri": "https://x.com/martin_musagara"
+      }
+    ]
+  }
+}
